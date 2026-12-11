@@ -1,0 +1,9 @@
+data/
+models/
+__pycache__/
+samples/
+venv/
+.venv/
+logs/
+*.bak
+.DS_Store

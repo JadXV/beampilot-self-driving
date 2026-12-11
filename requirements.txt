@@ -1,0 +1,7 @@
+numpy
+opencv-python
+mss
+pynput
+pyobjc-framework-Quartz; sys_platform == "darwin"
+torch
+torchvision
