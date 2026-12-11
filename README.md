@@ -6,7 +6,7 @@ BeamPilot drives a car from camera pixels. A multi-camera rig feeds a neural dri
 
 The stack talks to the car through a small vehicle interface. Its reference platform is **BeamNG.drive**, a soft-body physics simulator, where BeamPilot is developed and validated.
 
-https://github.com/user-attachments/assets/de27da0a-ee1e-413a-9cbc-79e3a0a8480d
+https://github.com/user-attachments/assets/fa3d3677-dcf6-4723-87cb-14cc35fa6474
 
 <sub>BeamPilot engaged on a winding mountain road (34 s). Top left is the system's own front camera with its live status bar: speed, steering command, pedals, frame rate and the <code>AI</code> engagement flag.</sub>
 
